@@ -7,7 +7,7 @@ function ActiveCartRow({ cartitem, api_url }) {
           style={{ height: "35px" }}
           alt="..."
           className="img-fluid"
-          src={'https://storage.googleapis.com/shop-react-a.appspot.com/'+cartitem.product.image}
+          src={'https://res.cloudinary.com/x4qhkvvl/image/upload/'+cartitem.product.image}
         />
       </td>
       <td colSpan="3">

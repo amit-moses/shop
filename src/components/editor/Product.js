@@ -142,7 +142,7 @@ function Product({
                 style={{ height: "35px" }}
                 alt="..."
                 className="img-fluid"
-                src={'https://storage.googleapis.com/shop-react-a.appspot.com/'+product.image}
+                src={'https://res.cloudinary.com/x4qhkvvl/image/upload/'+product.image}
               />
             )}
           </td>
